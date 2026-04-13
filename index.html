@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>10 Year Life Simulator</title>
+        <style>
+            #popup {
+                position: fixed;
+                top: 30%;
+                left: 30%;
+                background: white;
+                padding: 20px;
+                border: 2px solid black;
+                display: none;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>10 Year Life Simulator</h1>
+        
+        <h2 id="year">Year: 2026</h2>
+        
+        <h3>Stats</h3>
+
+        <p>Track: <span id="track">50</span></p>
+        <p>Academics: <span id="academics">50</span></p>
+        <p>Programming: <span id="programming">20</span></p>
+        <p>Money: <span id="money">0</span></p>
+        <p>Happiness: <span id="happiness">70</span></p>
+
+        <h3>What do you do this year?</h3>
+
+        <div id="choices">
+            <button id="trackBtn">Train Track</button>
+            <button id="academicsBtn">Study</button>
+            <button id="programmingBtn">Practice Programming</button>
+        </div>
+
+        <h3 id ="actions">Actions: 3</h3>
+
+        <p id="eventText"></p>
+
+        <button id="nextBtn">Next Year</button>
+    
+        <div id="popup">
+            <p id="popupText">Choose main focus this year: </p>
+            <button onclick="partTimeJob()">Part-time job</button>
+            <button onclick="internship()">Internship search</button>
+        </div>
+       
+        <script src="script.js"></script>
+    </body>
+</html>
