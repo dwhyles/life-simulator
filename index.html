@@ -1,20 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+    <div class ="container">
     <head>
         <title>10 Year Life Simulator</title>
-        <style>
-            #popup {
-                position: fixed;
-                top: 30%;
-                left: 30%;
-                background: white;
-                padding: 20px;
-                border: 2px solid black;
-                display: none;
-            }
-        </style>
+        <link rel="stylesheet" href="style.css">
+
     </head>
     <body>
+        <div id="overlay"></div>
         <h1>10 Year Life Simulator</h1>
         
         <h2 id="year">Year: 2026</h2>
@@ -40,11 +33,13 @@
         <p id="eventText"></p>
 
         <button id="nextBtn">Next Year</button>
-    
+
+    </div>
+
         <div id="popup">
-            <p id="popupText">Choose main focus this year: </p>
-            <button onclick="partTimeJob()">Part-time job</button>
-            <button onclick="internship()">Internship search</button>
+            <p id="popupText"></p>
+            <button id="optionOneBtn">Option 1</button>
+            <button id="optionTwoBtn">Option 2</button>
         </div>
        
         <script src="script.js"></script>
